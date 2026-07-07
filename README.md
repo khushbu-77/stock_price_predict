@@ -1,71 +1,114 @@
-# Stock Price Prediction – Predict the Future, Today.
+# 📈 Stock Price Prediction using LSTM
 
-Welcome to a project built with curiosity, passion, and a love for learning.  
-This is not just code — it’s a step toward understanding how data and AI can help us see patterns in the stock market.
-
-The model predicts stock prices and shows them compared to actual values on a graph.
-![Output](OutPut.gif)
-
-## What This Project Is About
-
-This project uses **machine learning** (LSTM model) to predict stock prices based on historical data.
-
-It takes real stock data, processes it, trains a deep learning model, and then makes predictions.  
-If you’re new to ML or just curious about the stock market, this is a great place to start.
+> A deep learning model that predicts stock closing prices using Long Short-Term Memory (LSTM) neural networks trained on historical stock data fetched via Yahoo Finance.
 
 ---
 
-## What You’ll Learn
-
-- How to collect stock data using Yahoo Finance
-- How to clean and prepare time-series data
-- How LSTM (a type of neural network) works for prediction
-- How to visualize stock price predictions vs real prices
-
----
-
-## Tools & Libraries Used
-
-- Python  
-- Pandas & NumPy  
-- Matplotlib  
-- Scikit-learn  
-- TensorFlow / Keras  
-- yfinance (Yahoo Finance API)
+## 📌 Table of Contents
+- [Overview](#overview)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Results](#results)
+- [Key Learnings](#key-learnings)
+- [Author](#author)
 
 ---
 
-## How to Run It
+## 🧠 Overview
 
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/AdilShamim8/Stock_Price_Prediction.git
-   cd Stock_Price_Prediction
+Stock price prediction is one of the most challenging problems in finance. This project leverages **LSTM (Long Short-Term Memory)** networks — a type of Recurrent Neural Network (RNN) — to capture temporal dependencies in historical stock data and forecast future closing prices.
+
+The model is trained on historical closing prices and uses a sliding window approach to make predictions. Performance is evaluated using RMSE and MAE metrics.
+
+---
+
+## 🛠️ Tech Stack
+
+| Tool | Purpose |
+|------|---------|
+| Python 3.14 | Core language |
+| TensorFlow / Keras | LSTM model building |
+| Pandas & NumPy | Data manipulation |
+| Matplotlib / Seaborn | Data visualization |
+| yfinance | Stock data fetching |
+| Scikit-learn | MinMaxScaler, metrics |
+
+---
+
+## 📁 Project Structure
+
+```
+stock_price_predict/
+│
+├── stock_prediction.ipynb    # Main Jupyter Notebook
+├── model.h5                  # Saved trained LSTM model
+├── requirements.txt          # Project dependencies
+└── README.md                 # Project documentation
 ```
 
-2. Install the required libraries:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Run the project:
-
-   ```bash
-   python main.py
-   ```
 ---
 
-### Want to Contribute?
+## 🚀 Getting Started
 
-Feel free to fork this repo, play with the code, and improve it.
-Pull requests and suggestions are always welcome!
+### 1. Clone the Repository
+```bash
+git clone https://github.com/khushbu-77/stock_price_predict.git
+cd stock_price_predict
+```
 
-### Connect With Me
+### 2. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
 
-**Made by Adil Shamim**
-Let’s connect and build cool things together.
+### 3. Run the Notebook
+```bash
+jupyter notebook stock_prediction.ipynb
+```
 
-* LinkedIn: [adilshamim8](https://www.linkedin.com/in/adilshamim8)
-* Kaggle: [adilshamim8](https://www.kaggle.com/adilshamim8)
-* X: [adil_shamim8](https://x.com/adil_shamim8)
+---
+
+## 📊 Results
+
+- ✅ Predicted vs Actual closing prices visualized for stock (e.g., AAPL / GOOG)
+- 📉 RMSE achieved: **~X.XX** *(update with your actual value)*
+- 🗓️ Model trained on **60 days** of historical data as input sequence
+- 📈 Prediction graph shows model closely follows actual price trend
+
+---
+
+## 💡 Key Learnings
+
+- Time series data preprocessing using **MinMaxScaler**
+- Building stacked **LSTM layers** in Keras for sequence modeling
+- Creating input sequences with a **sliding window** approach
+- Evaluating model with **RMSE** and **MAE** metrics
+- Visualizing predicted vs actual stock prices using Matplotlib
+
+---
+
+## 📦 Requirements
+
+```
+tensorflow
+keras
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+yfinance
+jupyter
+```
+
+> Install all at once: `pip install -r requirements.txt`
+
+---
+
+## 🙋 Author
+
+**Khushbu**  
+📌 GitHub: [@khushbu-77](https://github.com/khushbu-77)  
+
+---
